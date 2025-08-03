@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登陆</title>
+    <style>
+        body{
+            background-color:skyblue;
+        }
+        #login{
+            width: 300px;
+            margin: 100px auto;
+            padding: 20px;
+            border-radius: 5px;
+            background-color: white;
+            box-shadow: 0 0 10px;
+        }
+        h1{
+            text-align: center;
+        }
+        input{
+            width: 250px ;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid;
+            border-radius: 5px;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+   <div id="login">
+        <h1>登录</h1>
+        <form>
+            <div class="1">
+                <label for="username">名字</label>
+                <input type="text" id="username" name="username" placeholder="输入你的jb名字">
+            </div>
+             <div class="1">
+                <label for="username">密码</label>
+                <input type="password" id="password" name="username"  placeholder="输入你的jb密码" >
+            </div>
+            <button type="submit" id="loginBtn">登录</button>
+        </form>
+   </div>
+   <script>
+    const loginBtn =document.getElementById('loginBtn');
+    loginBtn.addEventListener('click',function(){
+        const username =document.getElementById('username').value
+        const password =document.getElementById('password').value
+        if(username ==='123'|| password ==='123'){
+        alert("登录成功")
+        window.location.href="https://www.douyin.com/"}
+    })
+   </script>
+ </body>
+</html>
